@@ -1,0 +1,71 @@
+{
+  "status": "ok",
+  "totalResults": 5,
+  "articles": [
+    {
+      "source": {
+        "id": "bbc-sport",
+        "name": "BBC Sport"
+      },
+      "author": null,
+      "title": "South Africa vs Australia LIVE: Third Test, day four, Newlands, Cape Town - cricket score & updates",
+      "description": "South Africa face Australia in the series-deciding third Test at Newlands in Cape Town - follow live scores and live text updates.",
+      "url": "http://www.bbc.co.uk/sport/cricket/live/cqn49083vvpyt",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/04c5/live/a0504bf0-d438-11f1-9ba3-e16b46d57ce6.jpg",
+      "publishedAt": "2026-10-30T08:52:24.1720616Z",
+      "content": "Here we are then, day four of this all-important third Test - and the series could be decided today.\r\nAustralia will certainly hope so. South Africa will resume on 140-4 at Newlands, leading by just … [+367 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "https://www.abc.net.au/news/chris-de-silva/103728856, https://www.abc.net.au/news/simon-smale/10007892",
+      "title": "Live: Australia looking to push home advantage in Cape Town Test",
+      "description": "Australia is looking to rip through the South African batting line up to leave a manageable chase on a wearing pitch in the third Test at Cape Town's Newlands cricket ground. Follow live.",
+      "url": "https://www.abc.net.au/news/2026-10-30/test-cricket-live-updates-south-africa-vs-australia-cape-town/107330346",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/b0ee5e1c23b420f596e6a8c2b0dff875?impolicy=wcms_watermark_news&cropH=2025&cropW=3600&xPos=0&yPos=85&width=862&height=485&imformat=generic",
+      "publishedAt": "2026-10-30T07:45:49Z",
+      "content": "(AP Photos)\r\nHello everyone and welcome to the fourth (and final?) day's play from Cape Town, as this topsy turvy series seems set to reach its conclusion, one way or another.\r\nAnother brilliant day … [+898 chars]"
+    },
+    {
+      "source": {
+        "id": "the-sport-bible",
+        "name": "The Sport Bible"
+      },
+      "author": "Brendan McGilligan",
+      "title": "Ricky Ponting urges Australia to drop two players after 'embarrassing' Bangladesh defeat",
+      "description": "Cricket icon Ricky Ponting urges Australia to drop two players after an 'embarrassing' defeat to Bangladesh.",
+      "url": "https://www.thesportbible.com/other/cricket-australia-bangladesh-ricky-ponting-test-defeat-239189-20260817",
+      "urlToImage": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blta90d05ad41a54a71/bltcca9128b7de79d43/6a82be58f2fc6f234842e460/Hasan_Mahmud_of_Bangladesh_celebrates_after_taking_the_wicket_of_Travis_Head_of_Australia_during_day_three_of_the_First_Test_Match_in_the_series_between_Australia_and_Bangladesh_at_Marrara_Stadium_on_August_15_2026_in_D.jpg",
+      "publishedAt": "2026-08-17T08:25:29Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "espn-cric-info",
+        "name": "ESPN Cric Info"
+      },
+      "author": null,
+      "title": "PCB hands Umar Akmal three-year ban from all cricket | ESPNcricinfo.com",
+      "description": "Penalty after the batsman pleaded guilty to not reporting corrupt approaches | ESPNcricinfo.com",
+      "url": "http://www.espncricinfo.com/story/_/id/29103103/pcb-hands-umar-akmal-three-year-ban-all-cricket",
+      "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1099495_800x450.jpg",
+      "publishedAt": "2020-04-27T11:41:47Z",
+      "content": "Umar Akmal's troubled cricket career has hit its biggest roadblock yet, with the PCB handing him a ban from all representative cricket for three years after he pleaded guilty of failing to report det… [+1506 chars]"
+    },
+    {
+      "source": {
+        "id": "espn-cric-info",
+        "name": "ESPN Cric Info"
+      },
+      "author": null,
+      "title": "What we learned from watching the 1992 World Cup final in full again | ESPNcricinfo.com",
+      "description": "Wides, lbw calls, swing - plenty of things were different in white-ball cricket back then | ESPNcricinfo.com",
+      "url": "http://www.espncricinfo.com/story/_/id/28970907/learned-watching-1992-world-cup-final-full-again",
+      "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1219926_1296x729.jpg",
+      "publishedAt": "2020-03-30T15:26:05Z",
+      "content": "Last week, we at ESPNcricinfo did something we have been thinking of doing for eight years now: pretend-live ball-by-ball commentary for a classic cricket match. We knew the result, yes, but we tried… [+6823 chars]"
+    }
+  ]
+}
