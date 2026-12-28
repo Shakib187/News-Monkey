@@ -15,23 +15,22 @@ const News = (props) => {
     return string.charAt(0).toUpperCase() + string.slice(1);
   };
 
-  const updateNews = async (pageNo = page) => {
-    props.setProgress?.(10);
-    const url = `https://newsapi.org/v2/everything?q=${props.category}&sortBy=publishedAt&apiKey=${props.apiKey}&page=${pageNo}&pageSize=${props.pageSize}`;
-    setLoading(true);
+const updateNews = async (pageNo = 1) => {
+  props.setProgress?.(10);
+  const category = props.category || "cricket";
+  const pageSize = props.pageSize || 12;
+  const url = `/api/news?q=${encodeURIComponent(category)}&page=${pageNo}&pageSize=${pageSize}`;
 
-    let data = await fetch(url);
-    props.setProgress?.(30);
+  setLoading(true);
+  const res = await fetch(url);
+  const data = await res.json();
+  props.setProgress?.(70);
 
-    let parsedData = await data.json();
-    props.setProgress?.(70);
-
-    setArticles(parsedData.articles || []);
-    setTotalResults(parsedData.totalResults || 0);
-    setLoading(false);
-
-    props.setProgress?.(100);
-  };
+  setArticles(data.articles || []);
+  setTotalResults(data.totalResults || 0);
+  props.setProgress?.(100);
+  setLoading(false);
+};
 
   useEffect(() => {
     document.title = `${capitalizeFirstLetter(props.category)} - NewsMonkey`;
@@ -52,18 +51,19 @@ const News = (props) => {
   //   await updateNews(nextPage);
   // };
 
-  const fetchMoreData = async () => {
-    const nextPage = page + 1;
-    setPage(nextPage);
+ const fetchMoreData = async () => {
+  const nextPage = page + 1;
+  setPage(nextPage);
+  const category = props.category || "cricket";
+  const pageSize = props.pageSize || 12;
+  const url = `/api/news?q=${encodeURIComponent(category)}&page=${nextPage}&pageSize=${pageSize}`;
 
-    const url = `https://newsapi.org/v2/everything?q=${props.category}&sortBy=publishedAt&apiKey=${props.apiKey}&page=${nextPage}&pageSize=${props.pageSize}`;
-    let data = await fetch(url);
-    let parsedData = await data.json();
-
-    const newArticles = parsedData.articles || [];
-    setArticles((prevArticles) => prevArticles.concat(newArticles));
-    setTotalResults(parsedData.totalResults || 0);
-  };
+  const res = await fetch(url);
+  const parsedData = await res.json();
+  const newArticles = parsedData.articles || [];
+  setArticles((prevArticles) => prevArticles.concat(newArticles));
+  setTotalResults(parsedData.totalResults || 0);
+};
 
   return (
     <>
